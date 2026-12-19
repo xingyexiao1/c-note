@@ -6,7 +6,7 @@
 
 | 分类 | 笔记 | 格式 |
 |---|---|---|
-| C/C++ | 输入输出流重定向：`freopen()` | [Markdown](./notes/freopen.md) · [Word](./notes/输入输出流重定向freopen.docx) |
+| C/C++ | 输入输出流重定向：`freopen()` | [Markdown](./notes/freopen/freopen.md) · [Word](./notes/freopen/输入输出流重定向freopen.docx) |
 
 ## 目录结构
 
@@ -14,12 +14,14 @@
 c-note/
 ├── README.md
 └── notes/
-    ├── freopen.md
-    └── 输入输出流重定向freopen.docx
+    └── freopen/
+        ├── freopen.md
+        └── 输入输出流重定向freopen.docx
 ```
 
 ## 说明
 
+- 每篇笔记在 `notes/` 下使用单独的文件夹，文件夹名称为笔记名称（例如 `freopen`）。
 - Markdown 笔记可以直接在 GitHub 上在线阅读。
 - Word 文档是同一份笔记的导出格式，方便下载和打印。
-- 新增笔记时，在 `notes/` 目录下按主题添加文件，并更新本目录。
+- 新增笔记时，在 `notes/` 下新建对应笔记文件夹，并更新本目录。
