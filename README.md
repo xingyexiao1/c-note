@@ -7,6 +7,7 @@
 | 分类 | 笔记 | 格式 |
 |---|---|---|
 | C/C++ | 输入输出流重定向：`freopen()` | [Markdown](./notes/freopen-输入输出流重定向/freopen.md) · [Word](./notes/freopen-输入输出流重定向/输入输出流重定向freopen.docx) |
+| C/C++ | 指针变量的初始化 | [Markdown](./notes/pointer-init-指针变量的初始化/pointer-init.md) · [Word](./notes/pointer-init-指针变量的初始化/指针变量的初始化pointer-init.docx) |
 
 ## 技能
 
@@ -20,9 +21,12 @@
 c-note/
 ├── README.md
 ├── notes/
-│   └── freopen-输入输出流重定向/
-│       ├── freopen.md
-│       └── 输入输出流重定向freopen.docx
+│   ├── freopen-输入输出流重定向/
+│   │   ├── freopen.md
+│   │   └── 输入输出流重定向freopen.docx
+│   └── pointer-init-指针变量的初始化/
+│       ├── pointer-init.md
+│       └── 指针变量的初始化pointer-init.docx
 └── skills/
     └── c-note-publish/
         ├── SKILL.md
